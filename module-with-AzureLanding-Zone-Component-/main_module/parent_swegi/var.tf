@@ -1,0 +1,8 @@
+variable "swegiy" {
+  
+} 
+
+
+variable "v" {
+  
+}

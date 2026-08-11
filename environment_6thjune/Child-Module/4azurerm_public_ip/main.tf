@@ -1,0 +1,8 @@
+resource "azurerm_public_ip" "azurerm_public_ip" {
+    for_each = var.c_azurerm_public_ip 
+    name = each.value.name
+    location = each.value.location
+    resource_group_name = each.value.rg-name
+    allocation_method = each.value.allocation_method
+  
+}

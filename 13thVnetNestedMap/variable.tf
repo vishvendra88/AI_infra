@@ -1,0 +1,8 @@
+variable "x" {
+  
+}
+
+
+variable "z" {
+  
+}

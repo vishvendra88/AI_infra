@@ -1,0 +1,2 @@
+name     = "mytodoapp"
+location = "centralus"
